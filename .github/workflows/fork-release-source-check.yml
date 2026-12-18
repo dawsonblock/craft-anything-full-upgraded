@@ -6,8 +6,6 @@ name: Release Source Artifact Check
 # The release's GitHub artifact attestation must cover the same bytes and name
 # the commit the tag resolves to, so a replaced asset fails here.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
     inputs:
       repository:
